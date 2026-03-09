@@ -1,0 +1,210 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    margin-top: 35px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 90px;
+    margin-bottom: 30px;
+}
+
+table {
+    width: 90%;
+    height: 10vh;
+    margin: auto;
+}
+
+div {
+    text-align: left;
+}
+
+td {
+    width: 5%;
+    height: 1in;
+    border-radius: 5px;
+    transition: 0.1s;
+}
+
+td:hover {
+    transition: 0.1s;
+    transform: translateY(-10px);
+}
+
+.border {
+    border: solid;
+    text-align: center;
+}
+
+.naometais {
+    background-color: #B3D76A;
+}
+
+.gasesnobres {
+    background-color: #67AFDE;
+}
+
+.metaisalcalino {
+    background-color: orange;
+}
+
+.metaisterrosos {
+    background-color: yellow;
+}
+
+.transicao {
+    background-color: rgb(255, 167, 167);
+}
+
+.outros {
+    background-color: #A2C6D2;
+}
+
+.semi {
+    background-color: #66C4BC;
+}
+
+.halo {
+    background-color: #A7DFF3;
+}
+
+.lan {
+    background-color: #97D7E1;
+}
+
+.act {
+    background-color: #E2BDD8;
+}
+
+.colors {
+    display: flex;
+}
+
+
+
+#naometais_color {
+    background-color: #B3D76A;
+    padding-right: 20px;
+    height: 25px;
+    margin-top: 20px;
+    margin-right: 10px;
+}
+
+#naometais-texto {
+    margin-top: 20px;
+}
+
+
+
+#matisalc_color {
+    background-color: orange;
+    padding-right: 20px;
+    height: 25px;
+    margin-top: 20px;
+    margin-right: 10px;
+}
+
+#matisalc_texto {
+    margin-top: 20px;
+}
+
+
+
+
+#semi_color {
+    background-color: #66C4BC;
+    padding-right: 20px;
+    height: 25px;
+    margin-top: 20px;
+    margin-right: 10px;
+}
+
+#matisalc_texto {
+    margin-top: 20px;
+}
+
+
+
+#outros_color {
+    background-color: #A2C6D2;
+    padding-right: 20px;
+    height: 25px;
+    margin-top: 20px;
+    margin-right: 10px;
+}
+
+
+
+#lan_color {
+    background-color: #97D7E1;
+    padding-right: 20px;
+    height: 25px;
+    margin-top: 20px;
+    margin-right: 10px;
+}
+
+#lan_texto {
+    margin-top: 20px;
+}
+
+
+
+#gases_color {
+    background-color: #67AFDE;
+    padding-right: 20px;
+    height: 25px;
+    margin-top: 20px;
+    margin-right: 10px;
+}
+
+#gases_texto {
+    margin-top: 20px;
+}
+
+
+
+#alcalino_color {
+    background-color: yellow;
+    padding-right: 20px;
+    height: 25px;
+    margin-top: 20px;
+    margin-right: 10px;
+}
+
+
+
+
+#halo_color {
+    background-color: #A7DFF3;
+    padding-right: 20px;
+    height: 25px;
+    margin-top: 20px;
+    margin-right: 10px;
+}
+
+
+
+#tans_color {
+    background-color: rgb(255, 167, 167);
+    padding-right: 20px;
+    height: 25px;
+    margin-top: 20px;
+    margin-right: 10px;
+}
+
+
+
+#act_color {
+    background-color: #E2BDD8;
+    padding-right: 20px;
+    height: 25px;
+    margin-top: 20px;
+    margin-right: 10px;
+}
